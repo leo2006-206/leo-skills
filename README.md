@@ -27,4 +27,4 @@ Copy the skill folders you want:
 | `/100x-refine` | `/leo-100x-refine` |
 | `/hostile-review` | `/leo-hostile-review` |
 
-In Claude Code, `100x-refine` runs only when you call it by name.
+In Claude Code, `100x-refine` and `hostile-review` run only when you call them by name. Antigravity's `leo-hostile-review` asks the same in its description, which is an instruction to the agent and not an enforced block.

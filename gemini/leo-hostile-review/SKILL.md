@@ -1,6 +1,6 @@
 ---
 name: leo-hostile-review
-description: Freeze a piece of work, have a fresh hostile reviewer break it, turn every fault into a permanent test, have it repaired by someone else, and look again. Use when the user asks for a hostile or adversarial review, before a release, or when new code can lose data or give wrong answers. Not for text, throwaway prototypes, or while features are still being added.
+description: Freeze a piece of work, have a fresh hostile reviewer break it, turn every fault into a permanent test, have it repaired by someone else, and look again. Use only when the user invokes /leo-hostile-review. Never start it on your own, including before a release or after writing new code. Not for text, throwaway prototypes, or while features are still being added.
 argument-hint: "[what to review] [light|full]"
 ---
 

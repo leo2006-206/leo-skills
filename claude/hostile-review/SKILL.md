@@ -2,6 +2,7 @@
 name: hostile-review
 description: Freeze a piece of work, have a fresh hostile reviewer break it, turn every fault into a permanent test, have it repaired by someone else, and look again. Use when the user asks for a hostile or adversarial review, before a release, or when new code can lose data or give wrong answers. Not for text, throwaway prototypes, or while features are still being added.
 argument-hint: "[what to review] [light|full]"
+disable-model-invocation: true
 ---
 
 # Hostile review
