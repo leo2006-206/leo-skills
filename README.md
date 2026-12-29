@@ -8,7 +8,7 @@ My agent skills, in one version for Claude Code (`claude/`) and one for Gemini /
 |---|---|---|
 | **prompt-refine** | A rough prompt is easy to misread, and the agent may start work on the wrong reading. | Rewrites the prompt in clear technical wording without adding requirements, lists the changes that affect meaning, then waits for "go". |
 | **100x-refine** | "Make it much faster or cheaper" is too vague: no metric, no resource limit, no link to the real code. | Takes a light read-only look at the project and produces a first-principles optimization prompt with a target, constraints and real files, then waits. |
-| **hostile-review** | An author reviewing their own work tends to miss faults, and a fix without a test can quietly break again. | Freezes the work, has a fresh reviewer break it, turns each fault into a permanent test, has someone other than the reviewer repair it, then looks again. |
+| **hostile-review** | An author reviewing their own work tends to miss faults, and a fix without a test can quietly break again. | Shows you the plan and waits for your go, freezes the work, has a fresh reviewer break it, turns each fault into a permanent test, has someone other than the reviewer repair it, then looks again. |
 
 ## Install
 

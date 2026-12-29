@@ -21,9 +21,9 @@ Say which size you take and why, in one line.
 
 ## 1. Freeze and plan
 
-* Commit. Name the exact range (`git diff A..B`). New wishes go on a list for later.
 * Write down a short plan (one crisp list, under 25 lines): what is new; **what must never happen**, worst first (A: data lost or wrong, or a check that says ok when it is not; B: crash, hang, wrong answer; C: misleads); limits for time, memory and data; what may not be touched.
-* Ask the user only if A is not clear. Otherwise show the plan and go on.
+* Before committing or starting a reviewer, show the range, any uncommitted files that will go in, the size and the plan, then wait for "go". If class A is not clear, ask about it in the same message.
+* Commit. Name the exact range (`git diff A..B`). New wishes go on a list for later.
 * Count the tests now.
 
 
